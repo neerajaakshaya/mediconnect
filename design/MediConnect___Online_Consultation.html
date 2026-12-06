@@ -1,0 +1,266 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Consultation — MediConnect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="16f2407c2de66976===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#00429D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A58CA',
+        'light-on-primary-container': '#CCD8FF',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#86F2E4',
+        'light-on-secondary-container': '#006F66',
+        'light-tertiary': '#7F2B00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A63B01',
+        'light-on-tertiary-container': '#FFCEBC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#D8DADC',
+        'light-surface-bright': '#F7F9FB',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#DFE2F2',
+        'light-on-surface-variant': '#424653',
+        'light-outline': '#737785',
+        'light-outline-variant': '#C3C6D6',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F3',
+        'light-inverse-primary': '#B0C6FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B0C6FF',
+        'dark-on-primary': '#002C6F',
+        'dark-primary-container': '#0A58CA',
+        'dark-on-primary-container': '#CCD8FF',
+        'dark-secondary': '#6BD8CB',
+        'dark-on-secondary': '#003732',
+        'dark-secondary-container': '#29A195',
+        'dark-on-secondary-container': '#001D1A',
+        'dark-tertiary': '#FFB599',
+        'dark-on-tertiary': '#5A1C00',
+        'dark-tertiary-container': '#A63B01',
+        'dark-on-tertiary-container': '#FFCEBC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-dim': '#101415',
+        'dark-surface-bright': '#363A3B',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#424653',
+        'dark-on-surface-variant': '#C3C6D6',
+        'dark-outline': '#8C909F',
+        'dark-outline-variant': '#424653',
+        'dark-inverse-surface': '#E0E3E5',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#0958CA',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        'section': '80px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-lift': '200ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-lift': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-lift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Alata&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased">
+
+  <header class="bg-light-surface-container-lowest border-b border-light-outline-variant/60">
+    <div class="max-w-[1280px] mx-auto px-lg lg:px-2xl h-20 flex items-center justify-between gap-lg">
+      <div class="flex items-center gap-md">
+        <a href="../patient-dashboard/PatientDashboard.html" class="w-10 h-10 rounded-full bg-light-surface-container-low flex items-center justify-center text-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        </a>
+        <div>
+          <h1 class="font-headline text-title-lg text-light-on-surface">Telehealth Video Consultation</h1>
+          <p class="font-body text-body-sm text-light-secondary">HIPAA-Encrypted Session • ID: MC-2026-8493</p>
+        </div>
+      </div>
+      <span class="inline-flex items-center gap-xs px-md py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm tabular-nums">
+        Live • 12:42
+      </span>
+    </div>
+  </header>
+
+  <main class="py-xl">
+    <div class="max-w-[1280px] mx-auto px-lg lg:px-2xl grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+
+      <!-- Video Consultation Stage -->
+      <section class="lg:col-span-8 flex flex-col gap-lg">
+        <div class="relative rounded-xl overflow-hidden bg-light-inverse-surface border border-light-outline-variant/60 shadow-xl">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDMmCzIZ1eTW-GBI-d34k8xwsv9ZPLtQBq13B4lRlYfe360zOi_d4sbXAx6Di4JEzU8z2AidffSp826L8WbMS-DtRnLAzUw533gvYfGmMQ8yA2UX70yDstfkbvyYl_u6eBRJ8fANpc9_-11wr-uTlN_7piBZImXCJr5tahOgZeFck92sAro1nvFgeHxzOhiGwdIxT-WiVZComa44qTsfoXoFvapza89SNxBtfNYpo6CgJXwuw" alt="Dr. Elena Rostova on video call" class="w-full h-[380px] sm:h-[460px] object-cover opacity-95" data-stitch-original-src="26e79bb25d1616a1===../../images/doctor_elena.jpg">
+          <div class="absolute top-4 left-4 px-md py-1.5 rounded-full bg-light-inverse-surface/80 text-light-inverse-on-surface font-label text-label-sm">
+            Dr. Elena Rostova, MD • Cardiology
+          </div>
+          <!-- Patient PiP -->
+          <div class="absolute bottom-20 right-4 w-32 h-24 rounded-lg bg-light-primary-container text-light-on-primary border-2 border-light-surface-container-lowest flex items-center justify-center font-headline text-title-md shadow-lg">
+            Alex Rivera
+          </div>
+
+          <!-- Call Controls -->
+          <div class="bg-light-inverse-surface/95 p-md flex items-center justify-center gap-md">
+            <button type="button" onclick="this.classList.toggle(&#39;bg-light-error&#39;); this.classList.toggle(&#39;bg-light-surface-container-lowest/20&#39;)" aria-label="Toggle microphone" class="w-12 h-12 rounded-full bg-light-surface-container-lowest/20 text-light-inverse-on-surface flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mic</span>
+            </button>
+            <button type="button" onclick="this.classList.toggle(&#39;bg-light-error&#39;); this.classList.toggle(&#39;bg-light-surface-container-lowest/20&#39;)" aria-label="Toggle camera" class="w-12 h-12 rounded-full bg-light-surface-container-lowest/20 text-light-inverse-on-surface flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">videocam</span>
+            </button>
+            <button type="button" aria-label="Share screen" class="w-12 h-12 rounded-full bg-light-surface-container-lowest/20 text-light-inverse-on-surface flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">present_to_all</span>
+            </button>
+            <a href="../patient-dashboard/PatientDashboard.html" aria-label="End consultation" class="px-lg h-12 rounded-full bg-light-error text-light-on-error font-label text-label-md inline-flex items-center gap-xs">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">call_end</span>
+              <span>End Call</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Doctor & Patient Info + Appointment Details -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+          <div class="rounded-lg bg-light-surface-container-lowest p-lg border border-light-outline-variant/60 flex flex-col gap-xs">
+            <h2 class="font-title text-title-md text-light-on-surface">Consultation Participants</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant"><strong class="text-light-on-surface">Doctor:</strong> Dr. Elena Rostova, MD (Cardiology)</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant"><strong class="text-light-on-surface">Patient:</strong> Alex Rivera (ID: MC-PT-4092)</p>
+          </div>
+          <div class="rounded-lg bg-light-surface-container-lowest p-lg border border-light-outline-variant/60 flex flex-col gap-xs">
+            <h2 class="font-title text-title-md text-light-on-surface">Appointment Details</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant"><strong class="text-light-on-surface">Reason:</strong> Annual Cardiac Checkup &amp; ECG Review</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant"><strong class="text-light-on-surface">Scheduled:</strong> Mon, Dec 7, 2026 • 3:30 PM EST</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Chat Interface -->
+      <aside class="lg:col-span-4 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-[0_10px_30px_-10px_rgba(0,66,157,0.08)] flex flex-col">
+        <div class="p-lg border-b border-light-outline-variant/50">
+          <h2 class="font-headline text-headline-sm text-light-on-surface">Consultation Chat</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Share symptoms or prescription questions</p>
+        </div>
+
+        <div id="chat-messages" class="p-lg flex flex-col gap-md min-h-[320px]">
+          <div class="self-start max-w-[85%] rounded-lg bg-light-surface-container-low p-md font-body text-body-sm text-light-on-surface">
+            <p class="font-label text-label-sm text-light-primary pb-xs">Dr. Elena Rostova</p>
+            <p>Hello Alex! I have your latest 12-Lead ECG report open. How have your energy levels been this week?</p>
+          </div>
+
+          <div class="self-end max-w-[85%] rounded-lg bg-light-primary text-light-on-primary p-md font-body text-body-sm">
+            <p>Much better since starting the morning walks—no dizziness at all.</p>
+          </div>
+        </div>
+
+        <form onsubmit="sendChat(event)" class="p-md border-t border-light-outline-variant/50 flex items-center gap-sm">
+          <input id="chat-input" type="text" required placeholder="Type a message..." class="flex-1 rounded-full border border-light-outline-variant bg-light-surface px-md py-2 font-body text-body-sm">
+          <button type="submit" aria-label="Send message" class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+          </button>
+        </form>
+      </aside>
+    </div>
+  </main>
+
+  <script>
+    function sendChat(e) {
+      e.preventDefault();
+      const input = document.getElementById('chat-input');
+      const val = input.value.trim();
+      if (!val) return;
+      const box = document.getElementById('chat-messages');
+      const div = document.createElement('div');
+      div.className = 'self-end max-w-[85%] rounded-lg bg-light-primary text-light-on-primary p-md font-body text-body-sm';
+      div.textContent = val;
+      box.appendChild(div);
+      input.value = '';
+    }
+  </script>
+
+
+</body></html>

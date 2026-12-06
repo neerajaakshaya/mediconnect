@@ -1,0 +1,226 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Registration — MediConnect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="16f2407c2de66976===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#00429D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A58CA',
+        'light-on-primary-container': '#CCD8FF',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#86F2E4',
+        'light-on-secondary-container': '#006F66',
+        'light-tertiary': '#7F2B00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A63B01',
+        'light-on-tertiary-container': '#FFCEBC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#D8DADC',
+        'light-surface-bright': '#F7F9FB',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#DFE2F2',
+        'light-on-surface-variant': '#424653',
+        'light-outline': '#737785',
+        'light-outline-variant': '#C3C6D6',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F3',
+        'light-inverse-primary': '#B0C6FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B0C6FF',
+        'dark-on-primary': '#002C6F',
+        'dark-primary-container': '#0A58CA',
+        'dark-on-primary-container': '#CCD8FF',
+        'dark-secondary': '#6BD8CB',
+        'dark-on-secondary': '#003732',
+        'dark-secondary-container': '#29A195',
+        'dark-on-secondary-container': '#001D1A',
+        'dark-tertiary': '#FFB599',
+        'dark-on-tertiary': '#5A1C00',
+        'dark-tertiary-container': '#A63B01',
+        'dark-on-tertiary-container': '#FFCEBC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-dim': '#101415',
+        'dark-surface-bright': '#363A3B',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#424653',
+        'dark-on-surface-variant': '#C3C6D6',
+        'dark-outline': '#8C909F',
+        'dark-outline-variant': '#424653',
+        'dark-inverse-surface': '#E0E3E5',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#0958CA',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        'section': '80px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-lift': '200ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-lift': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-lift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Alata&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased">
+
+  <header class="bg-light-surface-container-lowest border-b border-light-outline-variant/60">
+    <div class="max-w-[1280px] mx-auto px-lg lg:px-2xl h-20 flex items-center justify-between gap-lg">
+      <a href="../mediconnect-home/MediConnectHome.html" class="flex items-center gap-sm shrink-0">
+        <div class="w-10 h-10 rounded-md bg-light-primary flex items-center justify-center text-light-on-primary shadow-sm">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">medical_services</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-light-on-surface leading-tight">MediConnect</span>
+          <span class="font-body text-body-sm text-light-secondary leading-tight">Provider Onboarding</span>
+        </div>
+      </a>
+      <a href="../mediconnect-home/MediConnectHome.html" class="font-label text-label-lg text-light-primary hover:underline">Back to Home</a>
+    </div>
+  </header>
+
+  <main class="py-2xl px-lg">
+    <div class="max-w-3xl mx-auto rounded-xl bg-light-surface-container-lowest p-xl md:p-2xl border border-light-outline-variant/60 shadow-[0_16px_40px_-16px_rgba(0,66,157,0.1)] flex flex-col gap-xl">
+      <div class="flex flex-col gap-xs">
+        <h1 class="font-display text-display-md-mobile md:text-headline-lg text-light-on-surface">Join MediConnect as a Verified Doctor</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant">Submit your medical credentials for verification and start accepting in-clinic and telehealth bookings.</p>
+      </div>
+
+      <form onsubmit="event.preventDefault(); document.getElementById(&#39;doc-reg-success&#39;).classList.remove(&#39;hidden&#39;);" class="flex flex-col gap-lg">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+          <div class="flex flex-col gap-xs">
+            <label for="dr-name" class="font-label text-label-md text-light-on-surface">Full Name (with Title)</label>
+            <input id="dr-name" type="text" required placeholder="Dr. Sofia Alvarez, MD" class="rounded-md border border-light-outline-variant bg-light-surface px-md py-2.5 font-body text-body-md">
+          </div>
+          <div class="flex flex-col gap-xs">
+            <label for="dr-email" class="font-label text-label-md text-light-on-surface">Work Email</label>
+            <input id="dr-email" type="email" required placeholder="s.alvarez@hospital.org" class="rounded-md border border-light-outline-variant bg-light-surface px-md py-2.5 font-body text-body-md">
+          </div>
+          <div class="flex flex-col gap-xs">
+            <label for="dr-spec" class="font-label text-label-md text-light-on-surface">Primary Specialty</label>
+            <select id="dr-spec" class="rounded-md border border-light-outline-variant bg-light-surface px-md py-2.5 font-body text-body-md">
+              <option>Cardiology</option>
+              <option>Dermatology</option>
+              <option>Pediatrics</option>
+              <option>Orthopedics</option>
+              <option>Neurology</option>
+              <option>Primary Care</option>
+            </select>
+          </div>
+          <div class="flex flex-col gap-xs">
+            <label for="dr-license" class="font-label text-label-md text-light-on-surface">State Medical License #</label>
+            <input id="dr-license" type="text" required placeholder="NY-90412" class="rounded-md border border-light-outline-variant bg-light-surface px-md py-2.5 font-mono text-mono-sm">
+          </div>
+          <div class="flex flex-col gap-xs">
+            <label for="dr-hospital" class="font-label text-label-md text-light-on-surface">Primary Hospital / Clinic</label>
+            <input id="dr-hospital" type="text" required placeholder="NYU Langone Health" class="rounded-md border border-light-outline-variant bg-light-surface px-md py-2.5 font-body text-body-md">
+          </div>
+          <div class="flex flex-col gap-xs">
+            <label for="dr-fee" class="font-label text-label-md text-light-on-surface">Consultation Fee ($ USD)</label>
+            <input id="dr-fee" type="number" required value="175" class="rounded-md border border-light-outline-variant bg-light-surface px-md py-2.5 font-body text-body-md tabular-nums">
+          </div>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors shadow-sm">
+          Submit Application for Verification
+        </button>
+
+        <div id="doc-reg-success" class="hidden rounded-lg bg-light-secondary-container text-light-on-secondary-container p-md font-body text-body-md">
+          Application submitted! Our credentialing team will review your medical license within 24–48 hours.
+        </div>
+      </form>
+    </div>
+  </main>
+
+
+</body></html>

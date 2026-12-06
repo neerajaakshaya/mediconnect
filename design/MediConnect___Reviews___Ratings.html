@@ -1,0 +1,266 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews &amp; Ratings — MediConnect</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="16f2407c2de66976===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#00429D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0A58CA',
+        'light-on-primary-container': '#CCD8FF',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#86F2E4',
+        'light-on-secondary-container': '#006F66',
+        'light-tertiary': '#7F2B00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#A63B01',
+        'light-on-tertiary-container': '#FFCEBC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#D8DADC',
+        'light-surface-bright': '#F7F9FB',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#DFE2F2',
+        'light-on-surface-variant': '#424653',
+        'light-outline': '#737785',
+        'light-outline-variant': '#C3C6D6',
+        'light-inverse-surface': '#2D3133',
+        'light-inverse-on-surface': '#EFF1F3',
+        'light-inverse-primary': '#B0C6FF',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B0C6FF',
+        'dark-on-primary': '#002C6F',
+        'dark-primary-container': '#0A58CA',
+        'dark-on-primary-container': '#CCD8FF',
+        'dark-secondary': '#6BD8CB',
+        'dark-on-secondary': '#003732',
+        'dark-secondary-container': '#29A195',
+        'dark-on-secondary-container': '#001D1A',
+        'dark-tertiary': '#FFB599',
+        'dark-on-tertiary': '#5A1C00',
+        'dark-tertiary-container': '#A63B01',
+        'dark-on-tertiary-container': '#FFCEBC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-dim': '#101415',
+        'dark-surface-bright': '#363A3B',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#424653',
+        'dark-on-surface-variant': '#C3C6D6',
+        'dark-outline': '#8C909F',
+        'dark-outline-variant': '#424653',
+        'dark-inverse-surface': '#E0E3E5',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#0958CA',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        'section': '80px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-lift': '200ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-lift': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-lift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Alata&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased">
+
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest/95 backdrop-blur-md border-b border-light-outline-variant/60">
+    <div class="max-w-[1280px] mx-auto px-lg lg:px-2xl h-20 flex items-center justify-between gap-lg">
+      <a href="../mediconnect-home/MediConnectHome.html" class="flex items-center gap-sm shrink-0">
+        <div class="w-10 h-10 rounded-md bg-light-primary flex items-center justify-center text-light-on-primary shadow-sm">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">medical_services</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-lg text-light-on-surface leading-tight">MediConnect</span>
+          <span class="font-body text-body-sm text-light-secondary leading-tight">Your Health, Our Priority.</span>
+        </div>
+      </a>
+      <a href="../doctor-profile/DoctorProfile.html" class="font-label text-label-lg text-light-primary hover:underline">Back to Doctor Profile</a>
+    </div>
+  </header>
+
+  <main class="py-2xl">
+    <div class="max-w-[1280px] mx-auto px-lg lg:px-2xl grid grid-cols-1 lg:grid-cols-12 gap-xl items-start">
+
+      <!-- Left: Rating Summary & Write Review -->
+      <aside class="lg:col-span-4 flex flex-col gap-lg">
+        <div class="rounded-lg bg-light-surface-container-lowest p-xl border border-light-outline-variant/60 flex flex-col gap-md">
+          <div class="flex items-baseline gap-sm">
+            <span class="font-display text-display-lg text-light-primary tabular-nums">4.9</span>
+            <span class="font-body text-body-md text-light-on-surface-variant">out of 5.0 (214 Reviews)</span>
+          </div>
+          <div class="flex flex-col gap-xs font-body text-body-sm text-light-on-surface-variant">
+            <div class="flex items-center gap-sm"><span>5 ★</span><div class="flex-1 h-2 rounded-full bg-light-surface-container"><div class="w-11/12 h-2 rounded-full bg-light-secondary"></div></div><span>91%</span></div>
+            <div class="flex items-center gap-sm"><span>4 ★</span><div class="flex-1 h-2 rounded-full bg-light-surface-container"><div class="w-1/12 h-2 rounded-full bg-light-primary"></div></div><span>7%</span></div>
+            <div class="flex items-center gap-sm"><span>3 ★</span><div class="flex-1 h-2 rounded-full bg-light-surface-container"><div class="w-1 h-2 rounded-full bg-light-outline"></div></div><span>2%</span></div>
+          </div>
+        </div>
+
+        <form onsubmit="submitReview(event)" class="rounded-lg bg-light-surface-container-lowest p-xl border border-light-outline-variant/60 flex flex-col gap-md">
+          <h2 class="font-headline text-headline-sm text-light-on-surface">Write a Review</h2>
+          <div class="flex items-center gap-xs" aria-label="Select star rating">
+            <button type="button" onclick="setRating(1)" class="star-btn text-light-secondary"><span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+            <button type="button" onclick="setRating(2)" class="star-btn text-light-secondary"><span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+            <button type="button" onclick="setRating(3)" class="star-btn text-light-secondary"><span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+            <button type="button" onclick="setRating(4)" class="star-btn text-light-secondary"><span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+            <button type="button" onclick="setRating(5)" class="star-btn text-light-secondary"><span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">star</span></button>
+          </div>
+          <textarea id="rev-text" required rows="3" placeholder="Share your experience with Dr. Elena Rostova..." class="rounded-md border border-light-outline-variant bg-light-surface px-md py-2.5 font-body text-body-md"></textarea>
+          <button type="submit" class="py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md">Submit Review</button>
+        </form>
+      </aside>
+
+      <!-- Right: Written Reviews + Doctor Responses -->
+      <section id="reviews-list" class="lg:col-span-8 flex flex-col gap-lg">
+        <h1 class="font-display text-display-md-mobile md:text-headline-lg text-light-on-surface">Verified Patient Reviews</h1>
+
+        <article class="rounded-lg bg-light-surface-container-lowest p-xl border border-light-outline-variant/60 flex flex-col gap-md">
+          <div class="flex items-center justify-between">
+            <div>
+              <h2 class="font-title text-title-md text-light-on-surface">Hannah Morales</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Cardiology Visit • Nov 2026</p>
+            </div>
+            <span class="font-label text-label-md text-light-secondary tabular-nums">5.0 ★</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            &#34;Dr. Rostova walked me through every detail of my ECG and answered all of my questions without rushing. Truly exceptional care.&#34;
+          </p>
+          <div class="rounded-md bg-light-surface-container-low p-md border-l-4 border-light-secondary">
+            <p class="font-label text-label-sm text-light-secondary pb-xs">Response from Dr. Elena Rostova, MD</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Thank you, Hannah! It was a pleasure seeing you, and I&#39;m glad our care plan is working well for you.</p>
+          </div>
+        </article>
+
+        <article class="rounded-lg bg-light-surface-container-lowest p-xl border border-light-outline-variant/60 flex flex-col gap-md">
+          <div class="flex items-center justify-between">
+            <div>
+              <h2 class="font-title text-title-md text-light-on-surface">Arthur Pendelton</h2>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Preventive Screening • Oct 2026</p>
+            </div>
+            <span class="font-label text-label-md text-light-secondary tabular-nums">5.0 ★</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            &#34;Zero wait time, clear explanation of lab results, and my prescription was sent to my pharmacy immediately.&#34;
+          </p>
+          <div class="rounded-md bg-light-surface-container-low p-md border-l-4 border-light-secondary">
+            <p class="font-label text-label-sm text-light-secondary pb-xs">Response from Dr. Elena Rostova, MD</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Appreciate the kind words, Arthur! See you at your 6-month checkup.</p>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    let currentStars = 5;
+    function setRating(n) {
+      currentStars = n;
+      document.querySelectorAll('.star-btn').forEach((b, i) => {
+        b.classList.toggle('text-light-secondary', i < n);
+        b.classList.toggle('text-light-outline-variant', i >= n);
+      });
+    }
+    function submitReview(e) {
+      e.preventDefault();
+      const txt = document.getElementById('rev-text').value.trim();
+      if (!txt) return;
+      const art = document.createElement('article');
+      art.className = 'rounded-lg bg-light-surface-container-lowest p-xl border border-light-outline-variant/60 flex flex-col gap-md';
+      art.innerHTML = `<div class="flex items-center justify-between"><div><h2 class="font-title text-title-md text-light-on-surface">Alex Rivera</h2><p class="font-body text-body-sm text-light-on-surface-variant">Just now</p></div><span class="font-label text-label-md text-light-secondary tabular-nums">${currentStars}.0 ★</span></div><p class="font-body text-body-md text-light-on-surface-variant">${txt}</p>`;
+      document.getElementById('reviews-list').appendChild(art);
+      document.getElementById('rev-text').value = '';
+    }
+  </script>
+
+
+</body></html>

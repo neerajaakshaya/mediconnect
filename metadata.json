@@ -1,0 +1,8 @@
+{
+  "name": "MediConnect",
+  "description": "Telehealth consultation, specialist booking, billing receipts, notifications, reviews, and emergency care portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
